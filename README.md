@@ -1,5 +1,7 @@
 # LENS — Generative Hybrid Cinema & Real-to-Anime POV Suite
 
+![LENS preview](social-preview.jpg)
+
 A project-agnostic production skill for **hybrid live-action POV × stylized 3D/anime AI filmmaking**:
 
 - **Zero-Drop Frame & Audio Forensics:** Extract every frame (`-vsync 0`), generate 5×5 timestamped contact sheets, and measure per-frame cuts, Laplacian focus pulses, curved eyelid blinks, optical-flow slow-mo cadence (`dup%` / `blend_ratio`), color science (`Sat%`, `p05`/`p99`, `R/B` warmth), and 0.25s STFT audio EQ dips / broadband whooshes.
