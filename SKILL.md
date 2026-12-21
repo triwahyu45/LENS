@@ -71,6 +71,8 @@ Before delivering any generated video or character bible:
 1. Run `python -B scripts/verify_loop_seam.py --video <out.mp4> --max-duration 59` (compact JSON pass).
 2. Extract a multi-frame contact sheet directly from the final `.mp4` (plus boundary frames `N-6..N` and `1..7`) and inspect via `read_file` for zero black dead-air, zero outline/sleeve drift, clean 5-finger hands, and safe-zone clearance.
 
+Optional support: [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
+
 ## Updates & Feedback (Optional)
 
 - **Weekly update check (read-only):** At most every 7 days, if `~/.config/arsenal/check_updates.py` exists, run `python -B ~/.config/arsenal/check_updates.py --quiet` (zero telemetry, never auto-overwrites; disable with `--disable`).
