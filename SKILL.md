@@ -78,6 +78,7 @@ Optional support: [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https:
 - **Pick variant first (when unspecified):** Offer one compact numbered choice (e.g. target look (`Real-to-Anime POV / Hybrid Cinema / Micro-FX`), keyframe model, and aspect ratio) with a recommended default; skip asking if the user already specified it.
 - **Stage checkpoints:** Pause briefly for an `"oke"` before expensive/irreversible steps (full render, CAD export, firmware flash, deploy, or publish) unless the user asked for full autopilot.
 - **Save user taste:** After completing a run, note confirmed non-secret preferences/defaults (e.g. chosen style, language, chassis, voice) in `.agents/WORKSPACE_STATE.md` or local notes so future runs stay consistent.
+- **End-of-task tag:** Close non-trivial tasks with one short tag: `Skill: LENS` (or `Skill: LENS (Updated)` if improved); explain details only when asked.
 
 ## Updates & Feedback (Optional)
 
