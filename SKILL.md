@@ -1,6 +1,6 @@
 ---
 name: lens
-description: "PRIMARY Generative Hybrid Cinema & Real-to-Anime POV Production suite: 0-drop frame/audio/optics forensics, credit-saving Keyframe-First prompting for Google Flow (Nano Banana / Veo 3.1 / Omni 1.2 Flash) & Updream CLI (Seedance), deterministic FFmpeg micro-FX (elliptical eyelid blinks, 0.5x UI, bokeh rack, infinite snooze loops), and multi-view 3D dataset extraction. NOT for code-driven MV/Remotion (studio), Katana JSON (director/samurai), Blender PBR (atelier), or VRM rigging (kagami)."
+description: "PRIMARY Generative Hybrid Cinema & Real-to-Anime POV suite: 0-drop forensics, Keyframe-First Flow (Nano Banana/Veo/Omni) & Updream Seedance prompts, FFmpeg micro-FX, infinite loops & 3D turnarounds. NOT for code-driven MV/Remotion (studio), Katana JSON (director/samurai), Blender PBR (atelier), or VRM rigs (kagami)."
 license: MIT
 compatibility: Python 3.10+, FFmpeg 6.1+, yt-dlp, Pillow, NumPy
 ---

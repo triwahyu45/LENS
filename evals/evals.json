@@ -1,0 +1,42 @@
+{
+  "skill_name": "lens",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "prompt": "Bedah video referensi real-to-anime POV ini frame demi frame, lalu susun prompt Keyframe-First hemat kredit untuk Google Flow Veo 3.1 dan Omni 1.2 Flash.",
+      "expected_trigger": "lens"
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "prompt": "Tambahkan kedipan mata elips melengkung, overlay viewfinder 0.5x yang aman dari caption TikTok, dan loop mulus dengan FFmpeg ke klip AI ini.",
+      "expected_trigger": "lens"
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "prompt": "Bangun turnaround 5 sudut di Nano Banana dulu sebelum generate video Seedance di Updream CLI agar kostum dan aksesori tidak berubah.",
+      "expected_trigger": "lens"
+    },
+    {
+      "id": 4,
+      "type": "negative",
+      "prompt": "Buat video kinetic typography 9:16 pakai HTML/CSS/SVG + Playwright yang sinkron dengan beat musik tanpa AI video generator.",
+      "expected_alternatives": ["studio"]
+    },
+    {
+      "id": 5,
+      "type": "negative",
+      "prompt": "Susun scene_spec.json Katana lengkap dengan 11-block storyboard dan Fix Card QA tanpa menulis kode renderer.",
+      "expected_alternatives": ["director", "samurai"]
+    },
+    {
+      "id": 6,
+      "type": "task",
+      "prompt": "Mengapa UI kamera 0.5x, flash, dan teks dikutip tidak boleh ditulis ke prompt video AI Veo/Omni?",
+      "expected_output": "Prompting UI/FX di generator video membuat elemen meleleh antar frame dan tanda kutip memicu subtitle/dialog palsu; hasilkan clean plate saja dan komposit UI serta micro-FX secara deterministik di FFmpeg."
+    }
+  ]
+}
