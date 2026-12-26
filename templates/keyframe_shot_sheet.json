@@ -1,0 +1,21 @@
+{
+  "project": "my-hybrid-short",
+  "aspect": "9:16",
+  "fps": 24,
+  "style_lock": {
+    "palette": ["#0f172a", "#38bdf8", "#f59e0b"],
+    "lens_default": "35mm anamorphic, shallow DOF f/2.0",
+    "lighting_story": "warm golden practical key from camera left, cool twilight fill"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "duration_sec": 3.0,
+      "model": "nano-banana -> veo",
+      "prompt_7slot": "Young roboticist in dark charcoal jacket adjusting a brass wheel module; leaning over steel bench; 35mm at eye height, slight 3/4 angle, f/2.2; warm desk lamp key left, deep shadow right; fine CNC toolpaths and brushed metal scratches; subject right two-thirds with clean left margin; muted slate, raw brass, one amber LED.",
+      "avoid": "wax skin, neon clutter, floating text, warped fingers",
+      "camera_motion": "slow push-in 4% linear",
+      "transition_out": "match-cut on wheel spin"
+    }
+  ]
+}
