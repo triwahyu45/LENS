@@ -1,6 +1,6 @@
 ---
 name: lens
-description: "PRIMARY Generative Hybrid Cinema & Real-to-Anime POV suite: 0-drop forensics, Keyframe-First Flow (Nano Banana/Veo/Omni) & Updream Seedance prompts, FFmpeg micro-FX, infinite loops & 3D turnarounds. NOT for code-driven MV/Remotion (studio), Katana JSON (director/samurai), Blender PBR (atelier), or VRM rigs (kagami)."
+description: "PRIMARY Generative Hybrid Cinema & Real-to-Anime POV suite: 0-drop forensics, Keyframe-First Flow (Nano Banana/Veo/Omni) & Updream Seedance prompts, FFmpeg micro-FX, infinite loops & 3D turnarounds. Use when generating hybrid AI cinema clips, keyframe sheets, or seamless POV loops. NOT for code-driven MV/Remotion (studio), Katana JSON (director/samurai), Blender PBR (atelier), or VRM rigs (kagami)."
 license: MIT
 compatibility: Python 3.10+, FFmpeg 6.1+, yt-dlp, Pillow, NumPy
 ---
@@ -14,6 +14,7 @@ End-to-end production discipline for hybrid live-action POV × stylized 3D/anime
 ---
 
 ## 5-Stage Zero-Waste Pipeline
+- **Golden Starter**: [`templates/keyframe_shot_sheet.json`](templates/keyframe_shot_sheet.json) (character/wardrobe lock + keyframe-first shot sheet template).
 
 1. **Forensics First (0-Drop Extraction):** Download reference via `yt-dlp`, extract every frame (`-vsync 0`) into numbered 5×5 contact sheets, and run per-frame telemetry (cuts, Laplacian sharpness, top/bottom luma, optical-flow cadence, color grade, and 0.25s STFT audio EQ). Never assume slow-mo, transitions, or source technique from casual playback. -> [`references/frame-forensics-rubric.md`](references/frame-forensics-rubric.md)
 2. **Keyframe-First Lock (0 Video Credits):** Build a modular character/wardrobe sheet (`Head & Accessories` + `Base Outfit` + `Outerwear/Bottoms`) in Nano Banana / Seedream first. Audit anatomy, garment sleeves, side-locked accessories, and zero-outline 3D PBR shading before spending a single video credit.
@@ -64,6 +65,18 @@ End-to-end production discipline for hybrid live-action POV × stylized 3D/anime
 - [`references/qa-and-defect-taxonomy.md`](references/qa-and-defect-taxonomy.md) — Generative artifact checklist, `[REF | GEN]` parity audit, & salvage/retry matrix.
 
 ---
+
+## Quick Workflow
+
+1. Extract reference frames (`ffmpeg -i ref.mp4 -vsync 0 frames/f%04d.png`) and inspect contact sheets before planning.
+2. Fill [`templates/keyframe_shot_sheet.json`](templates/keyframe_shot_sheet.json) and lock character/wardrobe keyframes first (0 video credits).
+3. Generate clean single-shot clips (`4s`/`6s`/`8s`) without prompted UI overlays or quoted text.
+4. Composite micro-FX/loop in FFmpeg and pass `python -B scripts/verify_loop_seam.py --video out.mp4 --max-duration 59`.
+
+## Example Prompt → Output
+
+- *Prompt:* "Turn this 6s POV reference into a seamless 30fps loop with blink transition."
+- *Output:* Filled `keyframe_shot_sheet.json`, clean Veo/Seedance prompt, FFmpeg micro-FX render, and `python -B scripts/verify_loop_seam.py --video out.mp4 --max-duration 59` passing.
 
 ## Mandatory Self-Audit
 
